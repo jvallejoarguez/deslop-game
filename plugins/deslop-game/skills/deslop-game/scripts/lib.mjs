@@ -141,7 +141,7 @@ export function load({ learned = true } = {}) {
 		local.push(p.id);
 	}
 	const answered = new Set(mine?.answered || []);
-	const leads = [...(base.research_leads || []), ...(mine?.research_leads || [])].filter((l, i, all) => !answered.has(l.ask) && all.findIndex(x => x.ask === l.ask) === i);
+	const leads = [...(mine?.research_leads || []), ...(base.research_leads || [])].filter((l, i, all) => !answered.has(l.ask) && all.findIndex(x => x.ask === l.ask) === i);
 	return {
 		...base, from, local, research_leads: leads,
 		researched: [base.researched, mine?.researched || ''].sort().at(-1),

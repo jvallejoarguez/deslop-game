@@ -56,6 +56,7 @@ function status() {
 			: '\nResearch now: a full pass, 10 to 15 searches, one for each area at least. The catalogue may be describing models people no longer use.');
 	console.log('\nOpen questions');
 	for (const l of c.research_leads.slice(0, 8)) console.log(`  - ${l.ask}`);
+	if (c.research_leads.length > 8) console.log(`  and ${c.research_leads.length - 8} more in patterns.json, under research_leads`);
 	console.log('\nOn watch: they need another independent source, or to be retired');
 	console.log('  ' + (c.patterns.filter(p => p.status === 'watch').map(p => p.id).join(', ') || 'none'));
 	console.log('\nLongest without being confirmed');
