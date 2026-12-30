@@ -1,0 +1,9 @@
+{
+	"name": "codebase-tuneup",
+	"description": "A full tune-up of any codebase: lost time, bugs nobody reported, dead code and useless tests, each one proved.",
+	"author": { "name": "jvallejodev", "url": "https://www.youtube.com/@jvallejodev" },
+	"homepage": "https://github.com/jvallejoarguez/skills",
+	"repository": "https://github.com/jvallejoarguez/skills",
+	"license": "MIT",
+	"keywords": ["performance", "cleanup", "audit", "tests"]
+}

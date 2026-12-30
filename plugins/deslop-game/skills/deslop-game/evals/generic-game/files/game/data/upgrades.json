@@ -1,0 +1,6 @@
+[
+	{ "name": "Bell of Embers", "text": "+10% damage", "flavor": "Some fires remember." },
+	{ "name": "Tidecaller", "text": "+8% speed", "flavor": "The sea keeps what it is given." },
+	{ "name": "Lantern Oath", "text": "+12% health", "flavor": "Not all light is kind." },
+	{ "name": "Hollow Chime", "text": "+5% crit", "flavor": "Silence is a kind of song." }
+]

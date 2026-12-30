@@ -1,0 +1,13 @@
+[gd_scene format=3]
+[sub_resource type="StyleBoxFlat" id="card"]
+bg_color = Color(0.1, 0.12, 0.2, 1)
+border_width_left = 4
+corner_radius_top_left = 12
+[node name="Title" type="Label"]
+text = "Emberfall: The Last Keeper"
+[node name="Subtitle" type="Label"]
+text = "Embark on an epic journey through a richly crafted world"
+[node name="Hint" type="Label"]
+text = "Press ENTER to begin"
+[node name="Footer" type="Label"]
+text = "Press E to interact. Press SPACE to dodge. Press ESC to pause."

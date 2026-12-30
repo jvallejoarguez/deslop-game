@@ -1,0 +1,9 @@
+{
+	"name": "deslop-game",
+	"description": "Finds what makes a game look like generic AI output, researches the newest patterns on every run and helps you choose something better.",
+	"author": { "name": "jvallejodev", "url": "https://www.youtube.com/@jvallejodev" },
+	"homepage": "https://github.com/jvallejoarguez/skills",
+	"repository": "https://github.com/jvallejoarguez/skills",
+	"license": "MIT",
+	"keywords": ["games", "gamedev", "design", "review"]
+}

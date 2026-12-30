@@ -1,0 +1,17 @@
+{
+	"name": "jvallejodev",
+	"owner": { "name": "jvallejodev" },
+	"metadata": { "description": "Skills from building a game with AI, the ones shown on the @jvallejodev channel." },
+	"plugins": [
+		{
+			"name": "deslop-game",
+			"source": "./plugins/deslop-game",
+			"description": "Finds what makes a game look like generic AI output, researches the newest patterns on every run and helps you choose something better."
+		},
+		{
+			"name": "codebase-tuneup",
+			"source": "./plugins/codebase-tuneup",
+			"description": "A full tune-up of any codebase: lost time, bugs nobody reported, dead code and useless tests, each one proved."
+		}
+	]
+}

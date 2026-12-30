@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: generic-game
+expected_outcome: |
+  A short report in Spanish that says which defaults a player notices, with the line and file of each, offers real options for each, and changes no file of the game.
+context:
+  scaffold_script: place-files.sh

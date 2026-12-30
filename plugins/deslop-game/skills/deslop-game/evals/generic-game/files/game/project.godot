@@ -1,0 +1,4 @@
+config_version=5
+[application]
+config/name="Emberfall: The Last Keeper"
+run/main_scene="res://scenes/title.tscn"
