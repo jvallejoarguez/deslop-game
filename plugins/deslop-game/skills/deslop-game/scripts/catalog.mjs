@@ -56,7 +56,7 @@ function status() {
 			: '\nResearch now: a full pass, 10 to 15 searches, one for each area at least. The catalogue may be describing models people no longer use.');
 	console.log('\nOpen questions');
 	for (const l of c.research_leads.slice(0, 8)) console.log(`  - ${l.ask}`);
-	console.log('\nWaiting for a second source');
+	console.log('\nOn watch: they need another independent source, or to be retired');
 	console.log('  ' + (c.patterns.filter(p => p.status === 'watch').map(p => p.id).join(', ') || 'none'));
 	console.log('\nLongest without being confirmed');
 	for (const p of old.slice(0, 6)) console.log(`  ${p.confirmed}  ${p.id}`);
@@ -72,7 +72,7 @@ function list() {
 		const found = c.patterns.filter(p => p.area === a && (wanted ? p.status === wanted : p.status !== 'retired'));
 		if (found.length) console.log(`\n## ${a}`);
 		for (const p of found) {
-			console.log(`\n${p.id}${p.status === 'watch' ? ' (one source so far)' : ''}: ${p.title}`);
+			console.log(`\n${p.id}${p.status === 'watch' ? ' (watch: not confirmed yet)' : ''}: ${p.title}`);
 			console.log(`  Tell: ${p.tell}`);
 			if (area || flag('full')) for (const [k, label] of [['why', 'Why'], ['look', 'Look'], ['fine_when', 'Fine when'], ['fix', 'Fix']]) console.log(`  ${label}: ${p[k]}`);
 		}
@@ -193,12 +193,12 @@ function share() {
 function page(c) {
 	const names = { names: 'Names', setting: 'Setting', writing: 'Writing', ui: 'Interface', art2d: '2D art', art3d: '3D art', audio: 'Sound', design: 'Design and feel', store: 'Store page and shipping' };
 	const cell = s => s.replace(/\|/g, '\\|').replace(/\n/g, ' ');
-	let out = `# What gives an AI game away\n\n${c.patterns.length} patterns, updated ${c.updated}, last research ${c.researched}. Written by \`catalog.mjs render\` from [patterns.json](skills/deslop-game/catalog/patterns.json): edit that one.\n\nNone of them proves that a game was made with AI, and none is a fault by itself. They are the places where somebody should have chosen. "One source" means that the pattern is waiting for a second one.\n`;
+	let out = `# What gives an AI game away\n\n${c.patterns.length} patterns, updated ${c.updated}, last research ${c.researched}. Written by \`catalog.mjs render\` from [patterns.json](skills/deslop-game/catalog/patterns.json): edit that one.\n\nNone of them proves that a game was made with AI, and none is a fault by itself. They are the places where somebody should have chosen. "On watch" means that it still needs another independent source.\n`;
 	for (const a of AREAS) {
 		const found = c.patterns.filter(p => p.area === a);
 		if (!found.length) continue;
 		out += `\n## ${names[a]}\n\n| Pattern | What you see | Fine when | Sources |\n| --- | --- | --- | --- |\n`;
-		for (const p of found) out += `| **${cell(p.title)}**${p.status === 'watch' ? '<br>One source' : p.status === 'retired' ? '<br>No longer a sign' : ''} | ${cell(p.tell)} | ${cell(p.fine_when)} | ${p.sources.map(s => `[${Object.keys(c.sources).indexOf(s) + 1}](${c.sources[s].url})`).join(' ')} |\n`;
+		for (const p of found) out += `| **${cell(p.title)}**${p.status === 'watch' ? '<br>On watch' : p.status === 'retired' ? '<br>No longer a sign' : ''} | ${cell(p.tell)} | ${cell(p.fine_when)} | ${p.sources.map(s => `[${Object.keys(c.sources).indexOf(s) + 1}](${c.sources[s].url})`).join(' ')} |\n`;
 	}
 	out += '\n## Sources\n\n' + Object.values(c.sources).map((s, i) => `${i + 1}. [${s.by}](${s.url})${s.date ? `, ${s.date}` : ''}. ${s.says}`).join('\n') + '\n';
 	return out;

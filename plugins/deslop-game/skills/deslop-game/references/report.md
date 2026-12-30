@@ -33,9 +33,10 @@ Write it in the language of the maker, for someone who is proud of their game an
 <New patterns or changes since the last run, with links. Which date the catalogue has.>
 ```
 
-- **The card** has 16 squares: the ones that matter for this game, with at least one from names, writing, interface, art, sound, design and store. It is a joke that helps to look, so no score, no percentage and no "AI probability".
+- **The card** has 16 squares, or 9 for a prototype or when you could only see a part. Choose the ones that matter for this game, across names, writing, interface, art, sound, design and store. If more than a third would be "?", make it smaller. It is a joke that helps to look, so no score, no percentage and no "AI probability".
 - **Five to ten decisions, no more.** Group what has the same cause: forty lanterns are one decision.
 - **Evidence for each one**: the line, the picture or the count, and where it is. If it is an opinion of yours, say so.
 - **Three real options**, with the one you would take and why. "Make it more unique" is not an option.
 - **Do not soften and do not mock.** "The names are the first ones any model gives" helps. "This is slop" does not.
+- **If the research changed nothing for this game**, one line is enough.
 - If the game is in good shape, say it in the first line and make the report shorter.

@@ -27,6 +27,10 @@
 		{
 			"ask": "What replaced teal? The default palette changes with each release.",
 			"since": "2026-12-30"
+		},
+		{
+			"since": "2026-12-30",
+			"ask": "Players say that a dialogue reads as generated without naming why: robotic, boring, predictable. Find a developer or a study that names the traits, with lines before and after."
 		}
 	],
 	"sources": {
@@ -197,6 +201,27 @@
 			"url": "https://www.youtube.com/@jvallejodev",
 			"by": "@jvallejodev, on the unreleased roguelike of the channel",
 			"says": "A clean-up of the game: bells, lanterns, two-word places, default names, teal, a caption under everything and rules repeated on every screen."
+		},
+		"allthings-tts-2025": {
+			"kind": "article",
+			"date": "2025-11-19",
+			"url": "https://allthings.how/arc-raiders-and-ai-what-the-game-actually-uses-and-why-its-controversial/",
+			"by": "Pallav Pathak, All Things How",
+			"says": "Players notice the text-to-speech lines of a big shooter mostly in traders and quest-givers: flat intonation, odd stresses and a slight robotic edge. No counts."
+		},
+		"pcgamesn-voices-2026": {
+			"kind": "article",
+			"date": "2026-03-14",
+			"url": "https://www.pcgamesn.com/arc-raiders/ai-voices-replaced",
+			"by": "Ken Allsop, PCGamesN",
+			"says": "The head of the same studio admits a difference in quality between generated voices and actors, and says that some lines were recorded again with people. It names no audible trait."
+		},
+		"dexerto-human-voice-2026": {
+			"kind": "article",
+			"date": "2026-09-18",
+			"url": "https://www.dexerto.com/gaming/indie-dev-accused-of-using-ai-voice-acting-in-steam-game-reveals-it-was-actually-his-wife-3410085/",
+			"by": "Dexerto",
+			"says": "A Steam review rejected a game for its generated voice. The developer answered that it was his wife, in her first acting job. Evidence that the ear alone gets it wrong."
 		}
 	},
 	"patterns": [
@@ -1633,6 +1658,24 @@
 			"detect": {
 				"measure": "audio_tags"
 			}
+		},
+		{
+			"first_seen": "2026-12-30",
+			"id": "voice-reads-the-script",
+			"area": "audio",
+			"status": "watch",
+			"title": "A voice that reads instead of talking",
+			"tell": "Flat intonation, the stress on the wrong word and the same delivery whatever is happening, above all in shopkeepers and quest-givers who repeat their lines.",
+			"why": "Text-to-speech gets the line without the scene: nobody told it who is listening, what just happened or which word matters.",
+			"look": "Somebody has to listen. Play ten lines of one character in a row, then the same line after a victory and after a defeat.",
+			"fine_when": "The speaker is a machine or a loudspeaker. A person in a first acting job can sound the same, so ask who recorded it before saying anything.",
+			"fix": "Decide which lines need a voice at all. Record those with a person who knows the scene, and leave the rest as text or as a short sound. If a generated voice stays, the store page says so.",
+			"sources": [
+				"allthings-tts-2025",
+				"pcgamesn-voices-2026",
+				"dexerto-human-voice-2026"
+			],
+			"confirmed": "2026-12-30"
 		},
 		{
 			"id": "features-never-met",

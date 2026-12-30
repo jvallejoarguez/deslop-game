@@ -222,7 +222,7 @@ console.log(`${title}: ${files.length} files, ${lines.length} strings a player m
 console.log('A hit is a place to look. It does not say that AI made it, nor that it is wrong.\n');
 for (const f of all.filter(f => f.hits)) {
 	const rate = words && f.tally ? `, ${(f.hits / words * 1000).toFixed(1)} per 1,000 words` : '';
-	console.log(`${f.id} [${f.area}${f.status === 'watch' ? ', one source' : ''}]  ${f.hits} hit${f.hits === 1 ? '' : 's'}${f.files ? ` in ${f.files} file${f.files === 1 ? '' : 's'}${rate}` : ''}${f.declared ? `, and ${f.declared} declared` : ''}`);
+	console.log(`${f.id} [${f.area}${f.status === 'watch' ? ', on watch' : ''}]  ${f.hits} hit${f.hits === 1 ? '' : 's'}${f.files ? ` in ${f.files} file${f.files === 1 ? '' : 's'}${rate}` : ''}${f.declared ? `, and ${f.declared} declared` : ''}`);
 	if (f.note) console.log(`    ${f.note}`);
 	if (f.tally?.length > 1) console.log(`    ${f.tally.map(([w, n]) => `${w} ${n}`).join(', ')}`);
 	for (const e of (f.examples || []).slice(0, 4)) console.log(`    ${e.at}  ${e.text}`);

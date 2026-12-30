@@ -35,6 +35,7 @@ Read the README, the design notes and any file of rules for agents. Find out, as
 - What the maker is proud of and what they chose on purpose. Look for `.deslop-game.json`.
 - What ships: the build, the store page, the trailer. A sketch in a drawer is not slop.
 - Who made what. Work by a human artist or a licensed pack gets a different conversation.
+- Whether the game is public. If it is not, ask before typing its title or any name of its world into a search engine.
 
 ## 3. Scan
 
@@ -53,7 +54,7 @@ Most of what players notice cannot be counted. The scan ends with the list of pa
 - **Get real pictures**: the title, the first minute, a fight, each menu, a dialogue, the store capsule. Run the game if the project has a way to do it, never over the player's save. If you cannot, ask for screenshots and say what you did not see.
 - **Put things together.** Slop shows in groups: every name in one list, every portrait on one sheet, ten screenshots side by side, twenty sounds in a row.
 - **Read as a stranger.** Take the first ten minutes of text without the design document. Better, give it to an agent that knows nothing about the game and ask what it understood and which lines it skipped.
-- **Search the title and the main names on the web**, today. Someone else may have received the same ones.
+- **Search the title and the main names on the web**, today: somebody else may have received the same ones. Only the words themselves, never with the idea or the plot beside them, and only when the game is public or the maker said yes. Otherwise leave the search to them, in the list of what only they can check.
 - You cannot hear, and you may not be able to play. Say it, and give the maker the short list of what only they can check.
 
 ## 5. Decide what is slop
@@ -92,8 +93,8 @@ This is what keeps it from getting old, and it takes two minutes. Do it on every
 1. **Patterns.** Save what the research and this game taught you with `catalog.mjs add <file>`. If there was nothing new, run `catalog.mjs researched`.
 2. **Verdicts.** `catalog.mjs verdicts <file>` with `real`, `chosen` or `wrong` for each lead, and what the scan missed. It keeps ids and counts, nothing about the game. This is how a noisy detector gets found.
 3. **Repair.** If a pattern was `wrong` here, add the line that fooled it to its `misses`, written in neutral words, and tighten the expression. `add` refuses it until every example passes.
-4. **Share.** `catalog.mjs share` shows what this computer knows and the public catalogue does not. Show it to the user and ask once whether to send it; publishing is their decision. With a yes, follow what the command prints.
+4. **Share.** `catalog.mjs share` shows what this computer knows and the public catalogue does not. Say in one line at the end of your answer what you would send, and ask once; publishing is their decision. With a yes, follow what the command prints.
 
 Only the catalogue changes by itself. If these instructions or the scripts should change, tell the user or propose it as a pull request with the case that proves it: a skill that rewrites its own rules after reading the web can be talked into anything.
 
-**Nothing about the game leaves this computer.** No names, text, pictures, paths or plot in a shared pattern, an example or a web search, beyond the public title when the maker agrees to look it up.
+**Nothing about the game leaves this computer.** No names, text, pictures, paths or plot in a shared pattern, an example or a web search. The one exception is the title and names of a public game, or with permission.
