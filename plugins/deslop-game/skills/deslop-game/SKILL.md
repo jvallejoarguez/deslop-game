@@ -72,7 +72,7 @@ Then look for what the catalogue does not have. Which part of this game could be
 
 ## 6. Report
 
-Follow [references/report.md](references/report.md): short, in the maker's language, with the bingo card, the five to ten things worth deciding, what is already good and what you could not check. Then stop and let them choose, unless they already told you to go ahead.
+Follow [references/report.md](references/report.md): short, in the maker's language, with the bingo card, the three to seven things worth deciding, what is already good and what you could not check. Then stop and let them choose, unless they already told you to go ahead.
 
 ## 7. Fix what they choose
 
@@ -91,7 +91,7 @@ The scan leaves alone only what is declared, so a new lantern somewhere else sti
 This is what keeps it from getting old, and it takes two minutes. Do it on every run, before the last answer:
 
 1. **Patterns.** Save what the research and this game taught you with `catalog.mjs add <file>`. If there was nothing new, run `catalog.mjs researched`.
-2. **Verdicts.** `catalog.mjs verdicts <file>` with `real`, `chosen` or `wrong` for each lead, and what the scan missed. It keeps ids and counts, nothing about the game. This is how a noisy detector gets found.
+2. **Verdicts.** `catalog.mjs verdicts <file>` with `real`, `chosen`, `wrong` or `asked` (only the maker knows and has not said yet) for each lead, and what the scan missed. It keeps ids and counts, nothing about the game. This is how a noisy detector gets found.
 3. **Repair.** If a pattern was `wrong` here, add the line that fooled it to its `misses`, written in neutral words, and tighten the expression. `add` refuses it until every example passes.
 4. **Share.** `catalog.mjs share` shows what this computer knows and the public catalogue does not. Say in one line at the end of your answer what you would send, and ask once; publishing is their decision. With a yes, follow what the command prints.
 

@@ -31,6 +31,10 @@
 		{
 			"since": "2026-12-30",
 			"ask": "Players say that a dialogue reads as generated without naming why: robotic, boring, predictable. Find a developer or a study that names the traits, with lines before and after."
+		},
+		{
+			"since": "2026-12-30",
+			"ask": "Upgrades and items whose poetic name does not say what they do: do players complain about it in generated games? Find a source with examples."
 		}
 	],
 	"sources": {
@@ -222,6 +226,27 @@
 			"url": "https://www.dexerto.com/gaming/indie-dev-accused-of-using-ai-voice-acting-in-steam-game-reveals-it-was-actually-his-wife-3410085/",
 			"by": "Dexerto",
 			"says": "A Steam review rejected a game for its generated voice. The developer answered that it was his wife, in her first acting job. Evidence that the ear alone gets it wrong."
+		},
+		"itch-ai-games-thread-2026": {
+			"kind": "thread",
+			"date": null,
+			"url": "https://itch.io/post/16259447",
+			"by": "A commenter in the \"AI Games\" topic of a game jam on itch.io",
+			"says": "Fully generated jam entries share the same web framework, fonts, odd emoji and colours. They also tend to be cluttered, hard to read and a mix of mechanics with no clear direction. An opinion from one person, with no counts."
+		},
+		"vidaextra-codex-2025": {
+			"kind": "article",
+			"date": "2025-12-15",
+			"url": "https://www.vidaextra.com/rpg/primer-juego-hecho-al-100-ia-steam-aviso-que-revolucion-he-jugado-a-codex-mortis-esto-que-me-ha-parecido",
+			"by": "frankie mb, VidaExtra (in Spanish), after playing the demo of a game sold as made entirely with AI",
+			"says": "Finds a bland clone of the genre's reference game: repetitive fights, progression that hardly motivates, and generated art and sound with no cohesion between them."
+		},
+		"wayline-blessings-2025": {
+			"kind": "article",
+			"date": "2025-02-11",
+			"url": "https://www.wayline.io/blog/blessing-roulette-boosts-roguelite-engagement",
+			"by": "Gemma Ellison, blog of Wayline, which sells game assets",
+			"says": "Roguelite runs that lean on simple stat increases become monotonous and lack strategic depth. It is about design in general and does not mention generated games."
 		}
 	},
 	"patterns": [
@@ -817,7 +842,8 @@
 			"fix": "Change the rule, not the skin. One rule nobody else has is worth more than ten effects.",
 			"sources": [
 				"kattelu-2026",
-				"insidehook-2026"
+				"insidehook-2026",
+				"vidaextra-codex-2025"
 			]
 		},
 		{
@@ -1114,7 +1140,8 @@
 			"sources": [
 				"atum-thread-2026",
 				"itch-comments-2025",
-				"gameskit-2026"
+				"gameskit-2026",
+				"itch-ai-games-thread-2026"
 			],
 			"detect": {
 				"measure": "web_ui"
@@ -1331,7 +1358,8 @@
 			"fix": "Draw one small set of icons, or use a CC0 set and adjust it to the palette.",
 			"sources": [
 				"paralect-2026",
-				"gameskit-2026"
+				"gameskit-2026",
+				"itch-ai-games-thread-2026"
 			],
 			"detect": {
 				"measure": "emoji"
@@ -1388,7 +1416,8 @@
 			"sources": [
 				"paralect-2026",
 				"vibegamer-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"itch-ai-games-thread-2026"
 			]
 		},
 		{
@@ -1478,7 +1507,8 @@
 			"sources": [
 				"pcgamer-doomscroll-2025",
 				"vibegamer-2026",
-				"steam-reviews-2026"
+				"steam-reviews-2026",
+				"vidaextra-codex-2025"
 			]
 		},
 		{
@@ -1692,7 +1722,8 @@
 			"sources": [
 				"seagames-2025",
 				"vibegamer-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"itch-ai-games-thread-2026"
 			]
 		},
 		{
@@ -1703,12 +1734,13 @@
 			"first_seen": "2026-12-30",
 			"confirmed": "2026-12-30",
 			"tell": "+10% damage, +8% speed, +12% health. The best one is always clear, or it does not matter.",
-			"why": "Percentages are easy to generate and to balance on paper.",
+			"why": "Percentages are easy to generate and to balance on paper. Flat bonuses were a known weakness of the genre before generated games, so this points to a design nobody tested more than to a tool.",
 			"look": "Cover the numbers. Does each option change what your hands do? Record what players pick: an option nobody takes, or everybody takes, is not a choice.",
 			"fine_when": "It is a small reward between real choices.",
 			"fix": "Make an option change a verb: what the heavy attack does, not how much.",
 			"sources": [
-				"author-game-2026"
+				"author-game-2026",
+				"wayline-blessings-2025"
 			],
 			"detect": {
 				"in": [

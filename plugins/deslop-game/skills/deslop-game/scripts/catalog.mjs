@@ -126,7 +126,7 @@ function verdicts() {
 	const out = {};
 	for (const [id, what] of Object.entries(v.verdicts || {})) {
 		if (!known.has(id)) stop(`Unknown pattern: ${id}`);
-		if (!['real', 'chosen', 'wrong'].includes(what)) stop(`${id}: the verdict is real, chosen or wrong`);
+		if (!['real', 'chosen', 'wrong', 'asked'].includes(what)) stop(`${id}: the verdict is real, chosen, wrong or asked`);
 		out[id] = what;
 	}
 	const missed = (v.missed || []).map(m => AREAS.includes(m) || known.has(m) ? m : stop(`"missed" takes areas or pattern ids, not text about the game: ${m}`));
@@ -140,7 +140,7 @@ function lessons() {
 	if (!all.length) return console.log('No runs noted on this computer yet.');
 	const score = {}, missed = {};
 	for (const r of all) {
-		for (const [id, what] of Object.entries(r.verdicts)) (score[id] ||= { real: 0, chosen: 0, wrong: 0 })[what]++;
+		for (const [id, what] of Object.entries(r.verdicts)) (score[id] ||= { real: 0, chosen: 0, wrong: 0, asked: 0 })[what]++;
 		for (const m of r.missed) missed[m] = (missed[m] || 0) + 1;
 	}
 	console.log(`${all.length} run${all.length === 1 ? '' : 's'}, the last on ${all.at(-1).date}.`);
