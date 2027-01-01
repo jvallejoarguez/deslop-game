@@ -24,7 +24,7 @@ over-explaining [writing]  1 hit in 1 file, 6.4 per 1,000 words
 In Claude Code:
 
 ```
-/plugin marketplace add jvallejoarguez/skills
+/plugin marketplace add jvallejoarguez/deslop-game
 /plugin install deslop-game@jvallejodev
 ```
 
@@ -45,7 +45,7 @@ It reads the text, menus, pictures, WAV sounds and GLB models of Godot, Unity, w
 
 [The whole list](plugins/deslop-game/PATTERNS.md) covers names, setting, writing, interface, 2D and 3D art, sound, design and store pages, each with the pages it comes from. The ones that still need a second source are marked as on watch.
 
-Seen one that is missing? [Open an issue](https://github.com/jvallejoarguez/skills/issues/new/choose) with a link to where it shows. [CONTRIBUTING](CONTRIBUTING.md) explains what a pattern needs.
+Seen one that is missing? [Open an issue](https://github.com/jvallejoarguez/deslop-game/issues/new/choose) with a link to where it shows. [CONTRIBUTING](CONTRIBUTING.md) explains what a pattern needs.
 
 ## Also here: codebase-tuneup
 

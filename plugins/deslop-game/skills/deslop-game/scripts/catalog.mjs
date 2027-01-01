@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { AREAS, HOME, LEARNED, RUNS, SHIPPED, SYNCED, check, days, load, matcher, readJson, today, writeAtomic } from './lib.mjs';
 
-const REPO = 'jvallejoarguez/skills';
+const REPO = 'jvallejoarguez/deslop-game';
 const IN_REPO = 'plugins/deslop-game/skills/deslop-game/catalog/patterns.json';
 const RAW = process.env.DESLOP_GAME_CATALOG_URL || `https://raw.githubusercontent.com/${REPO}/main/${IN_REPO}`;
 const args = process.argv.slice(2);

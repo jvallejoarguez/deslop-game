@@ -24,7 +24,7 @@ over-explaining [writing]  1 hit in 1 file, 6.4 per 1,000 words
 En Claude Code:
 
 ```
-/plugin marketplace add jvallejoarguez/skills
+/plugin marketplace add jvallejoarguez/deslop-game
 /plugin install deslop-game@jvallejodev
 ```
 
@@ -48,7 +48,7 @@ Lee los textos, menús, imágenes, sonidos WAV y modelos GLB de proyectos de God
 3. Apunta en tu ordenador qué patrones acertaron y cuáles no.
 4. Te enseña lo nuevo y te pregunta si quieres mandarlo aquí. Si dices que sí, lo recibe todo el mundo.
 
-[La lista completa](plugins/deslop-game/PATTERNS.md) está en inglés y cada patrón enlaza las páginas de las que sale. ¿Has visto uno que falta? [Cuéntalo aquí](https://github.com/jvallejoarguez/skills/issues/new/choose) o lee [cómo contribuir](CONTRIBUTING.md).
+[La lista completa](plugins/deslop-game/PATTERNS.md) está en inglés y cada patrón enlaza las páginas de las que sale. ¿Has visto uno que falta? [Cuéntalo aquí](https://github.com/jvallejoarguez/deslop-game/issues/new/choose) o lee [cómo contribuir](CONTRIBUTING.md).
 
 ## También aquí: codebase-tuneup
 

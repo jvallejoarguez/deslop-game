@@ -1,6 +1,6 @@
 # Contribuir · Contributing
 
-**Lo más fácil / the easy way:** abre un [issue](https://github.com/jvallejoarguez/skills/issues/new/choose) con el patrón y un enlace donde se vea.
+**Lo más fácil / the easy way:** abre un [issue](https://github.com/jvallejoarguez/deslop-game/issues/new/choose) con el patrón y un enlace donde se vea.
 
 **Desde la skill / from the skill:** when `deslop-game` learns something it offers to share it. With your yes, it writes the pattern into a clone of this repository, you review the diff and open a pull request.
 
