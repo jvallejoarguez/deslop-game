@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 800" role="img" aria-labelledby="t"><title id="t">A bingo card with the columns S, L, O and P. All sixteen squares are stamped.</title>
+<rect width="880" height="800" fill="#ffd43b"/>
+<text x="140.0" y="122" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="#111">S</text>
+<text x="340.0" y="122" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="#111">L</text>
+<text x="540.0" y="122" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="#111">O</text>
+<text x="740.0" y="122" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="104" fill="#111">P</text>
+<ellipse cx="136.0" cy="215.0" rx="59" ry="59" transform="rotate(-27 136.0 215.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="352.0" cy="228.0" rx="56" ry="56" transform="rotate(7 352.0 228.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="542.0" cy="217.0" rx="56" ry="54" transform="rotate(-3 542.0 217.0)" fill="#e8112d" fill-opacity="0.44"/>
+<ellipse cx="728.0" cy="218.0" rx="56" ry="58" transform="rotate(-3 728.0 218.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="152.0" cy="369.0" rx="56" ry="55" transform="rotate(10 152.0 369.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="344.0" cy="352.0" rx="60" ry="58" transform="rotate(-5 344.0 352.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="533.0" cy="352.0" rx="60" ry="60" transform="rotate(-22 533.0 352.0)" fill="#e8112d" fill-opacity="0.44"/>
+<ellipse cx="739.0" cy="355.0" rx="60" ry="54" transform="rotate(6 739.0 355.0)" fill="#e8112d" fill-opacity="0.44"/>
+<ellipse cx="143.0" cy="496.0" rx="56" ry="58" transform="rotate(6 143.0 496.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="332.0" cy="502.0" rx="56" ry="58" transform="rotate(15 332.0 502.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="544.0" cy="492.0" rx="60" ry="55" transform="rotate(1 544.0 492.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="743.0" cy="504.0" rx="62" ry="56" transform="rotate(-1 743.0 504.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="140.0" cy="642.0" rx="58" ry="55" transform="rotate(20 140.0 642.0)" fill="#e8112d" fill-opacity="0.38"/>
+<ellipse cx="348.0" cy="638.0" rx="56" ry="58" transform="rotate(-11 348.0 638.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="541.0" cy="641.0" rx="61" ry="57" transform="rotate(-12 541.0 641.0)" fill="#e8112d" fill-opacity="0.5"/>
+<ellipse cx="728.0" cy="634.0" rx="60" ry="57" transform="rotate(-20 728.0 634.0)" fill="#e8112d" fill-opacity="0.44"/>
+<path d="M40 150V710M40 150H840" stroke="#111" stroke-width="5" stroke-linecap="square"/>
+<path d="M240 150V710M40 290H840" stroke="#111" stroke-width="5" stroke-linecap="square"/>
+<path d="M440 150V710M40 430H840" stroke="#111" stroke-width="5" stroke-linecap="square"/>
+<path d="M640 150V710M40 570H840" stroke="#111" stroke-width="5" stroke-linecap="square"/>
+<path d="M840 150V710M40 710H840" stroke="#111" stroke-width="5" stroke-linecap="square"/>
+<text x="140.0" y="215.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Names every</text>
+<text x="140.0" y="241.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">model picks</text>
+<text x="340.0" y="228.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Lanterns</text>
+<text x="540.0" y="228.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Embers</text>
+<text x="740.0" y="215.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Two-word</text>
+<text x="740.0" y="241.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">places</text>
+<text x="140.0" y="368.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Bells</text>
+<text x="340.0" y="355.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Controls</text>
+<text x="340.0" y="381.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">on every screen</text>
+<text x="540.0" y="355.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Lighthouse</text>
+<text x="540.0" y="381.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">keeper</text>
+<text x="740.0" y="355.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Tides and</text>
+<text x="740.0" y="381.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">harbours</text>
+<text x="140.0" y="495.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">The Veil,</text>
+<text x="140.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">The Hollow</text>
+<text x="340.0" y="495.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">A title others</text>
+<text x="340.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">also got</text>
+<text x="540.0" y="495.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Explains what</text>
+<text x="540.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">you can see</text>
+<text x="740.0" y="495.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Written for</text>
+<text x="740.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">the prompter</text>
+<text x="140.0" y="635.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Not a storm.</text>
+<text x="140.0" y="661.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">A memory.</text>
+<text x="340.0" y="635.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">Store-page</text>
+<text x="340.0" y="661.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">brochure talk</text>
+<text x="540.0" y="635.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">One stripe</text>
+<text x="540.0" y="661.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">on the card</text>
+<text x="740.0" y="635.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">+10%, +8%,</text>
+<text x="740.0" y="661.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="23" fill="#111">+12%, +5%</text>
+<text x="40" y="760" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="24" fill="#111">deslop-game</text><text x="840" y="760" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#111">Sample game, 157 words, full house</text></svg>

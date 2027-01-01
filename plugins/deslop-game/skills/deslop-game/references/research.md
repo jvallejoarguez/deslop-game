@@ -9,7 +9,7 @@ The question is always the same: **what are players and developers calling out n
 ## Where to look, in this order
 
 1. **The open questions** that `status` prints. Somebody left them because they could not answer them.
-2. **What came out since the last research.** Which text, image, music and 3D models are new? Each brings its own defaults. Search the name of the model with "game", "looks the same", "every game", "tell", "default style".
+2. **What came out since the last research.** Which LLMs are new? Each brings its own defaults in text, interface, sound and 3D made by code. Search the name of the model with "game", "looks the same", "every game", "tell", "default style".
 3. **What players say.** Steam reviews and forums, itch.io comments, Reddit, X, YouTube comments under new demos. Search for the complaint, not for the theory: "looks AI generated" game, "same UI", "AI slop" demo, "vibe coded" game jam.
 4. **What developers admit** about their own games. These are the best sources: they have the before and the after.
 5. **What somebody counted.** Papers and data sets with numbers.
@@ -20,6 +20,7 @@ Use the current year and month in the searches. Search in the maker's language t
 ## What counts as a source
 
 - You opened the page and read the part you cite. A search result is not a source.
+- **It is about a current frontier LLM**: the newest large model of each company, or the one just before it. Programs that only turn a picture or a text into a 3D model do not count: look for what the LLM builds itself in Blender, Three.js or the engine. Write the model and its version in `says`. When the page does not name it, go by the date and say that the model is not named. What an older or a smaller model did is not a source, not even with counts. Look for whether it still happens.
 - Two sources that copy the same thread are one source.
 - Pages that sell a cure for slop exaggerate the disease. They count, but say so in `by`, and look for another one.
 - "AI detectors" for pictures or text are not evidence of anything here.
@@ -56,7 +57,7 @@ Write a file like this in a temporary folder and run `catalog.mjs add <file>`. T
 
 - `area`: names, setting, writing, ui, art2d, art3d, audio, design or store.
 - `kind`: study (somebody counted), article, guide, thread or firsthand.
-- `status`: `active` needs two independent sources, or one study with counts. With one source it is `watch`. When a clue has stopped being true, make it `retired` and say in `why` what changed: a list that only grows ends up accusing everybody.
+- `status`: `active` needs two independent sources, or one study with counts. With one source it is `watch`. When a clue has stopped being true, make it `retired` and say in `why` what changed: a list that only grows ends up accusing everybody. A pattern whose sources are all about older models is the first one to check again.
 - `confirmed` is today's date when you leave it out. Add a pattern again with its `id` and a new source when you see it still happening, so the oldest ones come up for review.
 - `detect` is optional and only for what text can show. `words` match from the start of a word ("ember" finds "Emberdeep", not "remember"); `"match": "whole"` for full words; `"case": true` for names; `not` for words to skip; `regex` for the rest, simple ones. Choose `misses` that would really fool it.
 
