@@ -1,8 +1,8 @@
 {
 	"about": "What makes a game look as if nobody chose. Edit through scripts/catalog.mjs. References to files are relative to the skill.",
 	"schema": 1,
-	"updated": "2026-12-30",
-	"researched": "2026-12-30",
+	"updated": "2027-01-01",
+	"researched": "2027-01-01",
 	"research_leads": [
 		{
 			"ask": "Names that developers mention without a source we have read: Kael, Seraphina, Orin, Rowan, Silas, Isolde.",
@@ -10,10 +10,6 @@
 		},
 		{
 			"ask": "Do the newest models still default to Mara and lighthouses inside games, or only in short stories? Count titles and casts of recent jams.",
-			"since": "2026-12-30"
-		},
-		{
-			"ask": "Voice acting: which tells do players name for generated voices in games?",
 			"since": "2026-12-30"
 		},
 		{
@@ -25,16 +21,32 @@
 			"since": "2026-12-30"
 		},
 		{
-			"ask": "What replaced teal? The default palette changes with each release.",
-			"since": "2026-12-30"
-		},
-		{
 			"since": "2026-12-30",
 			"ask": "Players say that a dialogue reads as generated without naming why: robotic, boring, predictable. Find a developer or a study that names the traits, with lines before and after."
 		},
 		{
 			"since": "2026-12-30",
 			"ask": "Upgrades and items whose poetic name does not say what they do: do players complain about it in generated games? Find a source with examples."
+		},
+		{
+			"since": "2027-01-01",
+			"ask": "Cream, serif and terracotta are described on web pages. Do games made with current models have them too? Find one with pictures, or count the menus of a recent jam."
+		},
+		{
+			"since": "2027-01-01",
+			"ask": "Does each current model have its own look? One person got bright rounded glass from GPT-6.3 Astra, wood and warm light from Opus 5.5 and gold rings from Gemini 4 for the same object. Find a comparison with more than one."
+		},
+		{
+			"since": "2027-01-01",
+			"ask": "Is Bellwether still there in GPT-6.3 Astra, or did it go away with 6.2? If it went away, what took its place?"
+		},
+		{
+			"since": "2027-01-01",
+			"ask": "Ask the current models for a store page. Do they still write a brochure? The advertising tone has faded in articles, and nobody has looked at store pages."
+		},
+		{
+			"since": "2027-01-01",
+			"ask": "Objects that pretend to be a mechanic, such as levers with no effect: find a player or a developer who describes them in a game made with a current model."
 		}
 	],
 	"sources": {
@@ -101,33 +113,12 @@
 			"by": "AI Games Kit (sells a kit)",
 			"says": "Each open visual question gets the most common answer. Checks that return a number: contrast, greyscale, blur, icon size, a response to every input."
 		},
-		"edwards-3d-2024": {
-			"kind": "article",
-			"date": "2024-11-05",
-			"url": "https://www.gamedeveloper.com/art/how-devs-can-spot-ai-generated-3d-models",
-			"by": "Bryant Francis with the 3D artist Liz Edwards, Game Developer",
-			"says": "Lighting baked into the texture, jumbled UVs, dense automesh (a 50,000-triangle crate), limbs welded into blobs, rarely symmetrical. Photogrammetry shares some of it."
-		},
 		"monopix-2026": {
 			"kind": "article",
 			"date": "2026-03-22",
 			"url": "https://dev.to/handsupmin/why-ai-pixel-art-looks-fake-and-how-i-turned-it-into-real-pixel-art-5b1b",
 			"by": "The author of MonoPix",
 			"says": "Generated pixel art up close: blurry borders, anti-aliased edges, uneven grid, several colours inside one pixel cell."
-		},
-		"seagames-2025": {
-			"kind": "article",
-			"date": "2025-11-28",
-			"url": "https://dev.to/seagamesai/my-first-ai-generated-game-looked-great-on-paper-and-boring-on-screen-5eo4",
-			"by": "The SeaGames team, on their own game",
-			"says": "Lots of variety and no identity, difficulty spikes from nowhere, features that \"had never met each other\"."
-		},
-		"pcgamer-doomscroll-2025": {
-			"kind": "article",
-			"date": "2025-09-12",
-			"url": "https://www.pcgamer.com/software/ai/the-deflating-realization-that-a-neat-little-game-was-ai-all-along/",
-			"by": "Morgan Park, PC Gamer",
-			"says": "Obstacles that cannot hinder the player, unreadable plaques, monsters that look like they come from another game."
 		},
 		"pcgamer-capsules-2026": {
 			"kind": "article",
@@ -142,13 +133,6 @@
 			"url": "https://kotaku.com/exploring-steam-next-fest-with-an-ai-blocking-extension-is-very-depressing-2000706695",
 			"by": "Zack Zwiezen, Kotaku",
 			"says": "Covers, visuals and textures as the generated parts players meet first, and stand-ins that were going to be replaced and shipped."
-		},
-		"itch-comments-2025": {
-			"kind": "thread",
-			"date": null,
-			"url": "https://itch.io/post/14992970",
-			"by": "Comments on an itch.io game",
-			"says": "A player on AI games: they all use \"the same ugly UI\"."
 		},
 		"vibegamer-2026": {
 			"kind": "guide",
@@ -170,13 +154,6 @@
 			"url": "https://www.insidehook.com/tech/vibe-coded-video-games",
 			"by": "Minh Tran, InsideHook",
 			"says": "The wave after a model release: city simulators, small GTAs, shooters, all of them a version of an older game."
-		},
-		"techcrunch-wikipedia-2025": {
-			"kind": "article",
-			"date": "2025-11-20",
-			"url": "https://techcrunch.com/2025/11/20/the-best-guide-to-spotting-ai-writing-comes-from-wikipedia/",
-			"by": "Russell Brandom, TechCrunch, on Wikipedia's \"Signs of AI writing\"",
-			"says": "Inflated importance (\"a pivotal moment\"), sentences that end by \"reflecting\" or \"emphasizing\" something, television-advert language."
 		},
 		"isaac-music-2026": {
 			"kind": "article",
@@ -206,19 +183,12 @@
 			"by": "@jvallejodev, on the unreleased roguelike of the channel",
 			"says": "A clean-up of the game: bells, lanterns, two-word places, default names, teal, a caption under everything and rules repeated on every screen."
 		},
-		"allthings-tts-2025": {
-			"kind": "article",
-			"date": "2025-11-19",
-			"url": "https://allthings.how/arc-raiders-and-ai-what-the-game-actually-uses-and-why-its-controversial/",
-			"by": "Pallav Pathak, All Things How",
-			"says": "Players notice the text-to-speech lines of a big shooter mostly in traders and quest-givers: flat intonation, odd stresses and a slight robotic edge. No counts."
-		},
 		"pcgamesn-voices-2026": {
 			"kind": "article",
 			"date": "2026-03-14",
 			"url": "https://www.pcgamesn.com/arc-raiders/ai-voices-replaced",
 			"by": "Ken Allsop, PCGamesN",
-			"says": "The head of the same studio admits a difference in quality between generated voices and actors, and says that some lines were recorded again with people. It names no audible trait."
+			"says": "The head of the studio behind a big shooter admits a difference in quality between generated voices and actors, and says that some lines were recorded again with people. It names no audible trait."
 		},
 		"dexerto-human-voice-2026": {
 			"kind": "article",
@@ -234,19 +204,194 @@
 			"by": "A commenter in the \"AI Games\" topic of a game jam on itch.io",
 			"says": "Fully generated jam entries share the same web framework, fonts, odd emoji and colours. They also tend to be cluttered, hard to read and a mix of mechanics with no clear direction. An opinion from one person, with no counts."
 		},
-		"vidaextra-codex-2025": {
-			"kind": "article",
-			"date": "2025-12-15",
-			"url": "https://www.vidaextra.com/rpg/primer-juego-hecho-al-100-ia-steam-aviso-que-revolucion-he-jugado-a-codex-mortis-esto-que-me-ha-parecido",
-			"by": "frankie mb, VidaExtra (in Spanish), after playing the demo of a game sold as made entirely with AI",
-			"says": "Finds a bland clone of the genre's reference game: repetitive fights, progression that hardly motivates, and generated art and sound with no cohesion between them."
+		"pip-count-2026": {
+			"kind": "study",
+			"date": "2026-12-23",
+			"url": "https://x.com/1337isnot1337/status/2135779016242053235",
+			"by": "A developer, on X",
+			"says": "Asked four Claude models 88 times what they would be called as a small character: Pip, 88 times. Asked for another name for themselves, Opus, Sonnet and Fable said Wren 30 times out of 30. An informal count, at low temperature."
 		},
-		"wayline-blessings-2025": {
+		"willison-vibe-games-2026": {
+			"kind": "firsthand",
+			"date": "2026-10-28",
+			"url": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
+			"by": "Simon Willison, about their own games",
+			"says": "Four browser games made with Claude Opus 5.5 without reading the code. The prompts shown for a fantasy village never give it a name, and the game is called Emberwick. Most of the extra work went into playing it: a quest could not be finished because another part of the story had moved a character elsewhere."
+		},
+		"drewface-lanterns-2026": {
+			"kind": "thread",
+			"date": "2026-12-03",
+			"url": "https://x.com/__drewface/status/2128531703862071504",
+			"by": "A developer, on X",
+			"says": "With no theme in the prompt, about one generated game in three is about light, lanterns or embers, with words such as Lanternfall, Emberfall, Emberward and Lightfall. Points at Fable 5.2. An impression and not a count; others in the replies have seen it too."
+		},
+		"senko-dusk-patrol-2026": {
+			"kind": "firsthand",
+			"date": "2026-12-30",
+			"url": "https://news.ycombinator.com/item?id=51115767",
+			"by": "senko, on Hacker News, answering the article about everyone making the same game",
+			"says": "Makes small games to test models and has got the same Dusk Patrol more than once, down to the name. Puts it down to short prompts, and names a friend's racing game, worked on for months, as the one people keep playing."
+		},
+		"theo-bellwether-2026": {
+			"kind": "thread",
+			"date": "2026-11-17",
+			"url": "https://x.com/theo/status/2122762384704258122",
+			"by": "Theo Browne, on X",
+			"says": "Two people asked GPT-6.2 Astra for a creative new level, one for Majora's Mask and one for Outer Wilds. Both got water, music and bells, and both levels were called Bellwether. Several people tried it in the replies and got the name too, and one says that Opus 5.5 also likes Bellwether and Lanternfall."
+		},
+		"mollick-bellwether-2026": {
+			"kind": "firsthand",
+			"date": "2026-11-17",
+			"url": "https://x.com/emollick/status/2122783985134682207",
+			"by": "Ethan Mollick, on X",
+			"says": "Asked GPT-6.2 Astra for a puzzle and spy game in any setting it wanted, before knowing about the others. It was set in Bellwether Station."
+		},
+		"nielsen-aesthetic-2026": {
 			"kind": "article",
-			"date": "2025-02-11",
-			"url": "https://www.wayline.io/blog/blessing-roulette-boosts-roguelite-engagement",
-			"by": "Gemma Ellison, blog of Wayline, which sells game assets",
-			"says": "Roguelite runs that lean on simple stat increases become monotonous and lack strategic depth. It is about design in general and does not mention generated games."
+			"date": "2026-07-29",
+			"url": "https://blog.jim-nielsen.com/2026/ai-aesthetic/",
+			"by": "Jim Nielsen, on their own blog",
+			"says": "What a designer now associates with AI in software: beige and cream, orange accents, serif type, sparkles, shimmering text and very small thin icons. About apps and web pages, not games."
+		},
+		"yage-smells-2026": {
+			"kind": "article",
+			"date": "2026-12-12",
+			"url": "https://yage.ai/share/llm-ui-smells-two-step-audit-en-20261212.html",
+			"by": "yage.ai",
+			"says": "Once purple gradients are forbidden, models settle on a second default: oatmeal cream, large serif headings, monospace small text, muted terracotta or sage. Also numbered labels in monospace capitals above headings and status dots or VERIFIED pills on things that never change. About web pages."
+		},
+		"capital-tells-2026": {
+			"kind": "article",
+			"date": "2026-09-25",
+			"url": "https://capitalandcompute.net/blog/fix-ai-slop-design/",
+			"by": "Capital & Compute, a site with a directory of tools",
+			"says": "Names a second wave after purple: a cream background, a high-contrast serif and a clay accent, close to the colours of Claude's own interface. Also spaced capitals above titles and monospace labels. Says each trait is right for some briefs and a default in the rest. About web pages."
+		},
+		"jaymez-tells-2026": {
+			"kind": "thread",
+			"date": "2026-11-18",
+			"url": "https://x.com/ui_jaymez/status/2123172666869797065",
+			"by": "A designer who sells redesigns, on X",
+			"says": "What gives generated pages away: helper text under everything, small labels above titles, thin lines, shadows, blur, an arrow in almost every button, glow, and one word of the title in colour or italics."
+		},
+		"angaisb-texture-2026": {
+			"kind": "thread",
+			"date": "2026-12-21",
+			"url": "https://x.com/Angaisb_/status/2135128812518002805",
+			"by": "Angaisb_, on X, comparing the same game by two models",
+			"says": "Opus 5.6 tries to put too much texture on everything and its colours look washed out. A reply sees it in the stone wall, where every rock asks for attention. Another recognises the houses and the interface of the GPT-6.3 Astra version: theirs came out the same."
+		},
+		"qorpo-wrong-2026": {
+			"kind": "firsthand",
+			"date": "2026-11-28",
+			"url": "https://x.com/QORPOworld/status/2126608051167691111",
+			"by": "QORPO, a studio that promotes its game, on X",
+			"says": "Ten times their agents were sure and wrong in Unreal: a creature that floated higher after each fix, ten systems setting its height, another standing on an invisible box, a rider with the feet inside the board and the head turned 66 degrees backwards."
+		},
+		"angaisb-trigger-2026": {
+			"kind": "thread",
+			"date": "2026-12-21",
+			"url": "https://x.com/Angaisb_/status/2135114959025525234",
+			"by": "Angaisb_, on X, comparing a 3D weapon by two models",
+			"says": "The weapon by Opus 5.6 looks better because of its textures, not because the model is better, and its trigger is backwards."
+		},
+		"mollick-cutter-2026": {
+			"kind": "firsthand",
+			"date": "2026-11-17",
+			"url": "https://x.com/emollick/status/2122781928726437902",
+			"by": "Ethan Mollick, on X",
+			"says": "A naval game by GPT-6.2 Astra works and has very good models, and it came with false buoys, persuasion and rescues that nobody asked for. It had no way to shoot until they pointed it out."
+		},
+		"luca-scenes-2026": {
+			"kind": "thread",
+			"date": "2026-12-14",
+			"url": "https://x.com/lucaronin/status/2132431192548954593",
+			"by": "lucaronin, on X",
+			"says": "Nearly all the games made with GPT-6.3 Astra in their feed are 3D scenes: they look like games and have no mechanics, no writing and no fun."
+		},
+		"eigen-demos-2026": {
+			"kind": "firsthand",
+			"date": "2026-12-29",
+			"url": "https://x.com/EigenFunction_/status/2137763488672219206",
+			"by": "A developer using Opus 5.6 and GPT-6.3 Astra, on X",
+			"says": "Building a whole game is very different from a showy demo. Many of the demos they see from both models have little or no loop. Making the parts work together still takes a person's thought."
+		},
+		"antgames-lessons-2026": {
+			"kind": "firsthand",
+			"date": "2026-12-02",
+			"url": "https://community.deeplearning.ai/t/lessons-from-shipping-4-production-webgl2-html5-browser-games-with-heavy-claude-ai-assistance/896779",
+			"by": "A member of the Ant Games team, which promotes the four games",
+			"says": "A swinging iron ball and orbiting weapons looked right in the code and felt stiff in the hand. It took repeated play and measured changes to damping, hit pause and knockback. Materials and lights improvised by the model gave noisy scenes."
+		},
+		"wikipedia-signs-2026": {
+			"kind": "guide",
+			"date": "2026-12-30",
+			"url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+			"by": "Editors of Wikipedia",
+			"says": "Inflated importance is still listed as a current sign, with articles from October and November 2026: it reflected the growing influence of, it forms part of the wider history of. The advertising tone moved to the historical signs: newer models seldom use it unless somebody asks for it. The models behind the examples are not named."
+		},
+		"buddingmonkey-failure-2026": {
+			"kind": "thread",
+			"date": "2026-12-29",
+			"url": "https://x.com/buddingmonkey/status/2137785025701855234",
+			"by": "buddingmonkey, on X",
+			"says": "Many games made with AI by people who do not make games have no way to fail: the models produce games where winning is likely or certain. Most are too short for anybody to notice. Some replies agree, others answer with games of their own that do make you fail. The models are not named."
+		},
+		"shin-primitives-2026": {
+			"kind": "thread",
+			"date": "2026-12-15",
+			"url": "https://x.com/x_xShin/status/2132900648060379455",
+			"by": "x_xShin, on X, comparing one character by two models",
+			"says": "GPT-6.3 Astra stacked 26 primitives in Blender: a sphere for the head, cones for the ears, a cylinder for the skirt, subdivided twice, smoothed and painted in flat colours. Opus 5.6 started from 710 balls of clay and sculpted. One looks like a mannequin."
+		},
+		"soren-primitives-2026": {
+			"kind": "thread",
+			"date": "2026-12-02",
+			"url": "https://x.com/sorennxbt/status/2128177631405207918",
+			"by": "sorennxbt, on X, comparing one character by two models",
+			"says": "Gemini 4 Neon built a monster in Blender with 17 cylinders, spheres and cones, smoothed and painted flat green, with two black dots for eyes and a stick for an axe. Fable 5.2 sculpted the same one from clay."
+		},
+		"kiri-station-2026": {
+			"kind": "firsthand",
+			"date": "2026-12-15",
+			"url": "https://x.com/KIRI_Engine_App/status/2132748675768320300",
+			"by": "A 3D artist at KIRI Engine, a scanning app, on X",
+			"says": "Opened the Blender file of an old station by GPT-6.3 Astra. Striking from afar. Inside: no UVs, an image texture filled with one single colour, three arches in line where the photograph has a taller one, and people and details that fall apart up close."
+		},
+		"powell-primitives-2026": {
+			"kind": "thread",
+			"date": "2026-12-15",
+			"url": "https://x.com/jdakotapowell/status/2132849600033685656",
+			"by": "jdakotapowell, on X, on that station and on a park they reviewed",
+			"says": "What comes out of GPT-6.3 Astra and Blender is a pile of primitives smashed together, not yet good in accuracy, topology or optimisation. It is getting better."
+		},
+		"david-turntable-2026": {
+			"kind": "thread",
+			"date": "2026-11-26",
+			"url": "https://x.com/andreysuperior/status/2126058085353697470",
+			"by": "andreysuperior, on X, comparing one sculpture by two models",
+			"says": "GPT-6.2 Astra made a marble head in Blender that matches the reference picture from the front. Turned around, the back is not finished, and people in the replies see it. Fable 5.2 took four times longer and did all sides. The request said that only the likeness to the picture mattered."
+		},
+		"vlad-triangles-2026": {
+			"kind": "thread",
+			"date": "2026-12-15",
+			"url": "https://x.com/UncleVlad/status/2132957926713110533",
+			"by": "UncleVlad, on X, praising a game",
+			"says": "A horror game for the browser made with GPT-6.3 Astra. The hero alone has 244,052 triangles, told as an achievement."
+		},
+		"jozz-wire-2026": {
+			"kind": "thread",
+			"date": "2026-12-19",
+			"url": "https://x.com/JoZz321/status/2134248226945478922",
+			"by": "JoZz321, on X, comparing one character made in two ways",
+			"says": "The character that an AI wrote in Three.js has 458,000 triangles, so dense that its edges can hardly be read. The one made through Blender has 101,000, with pinching around the hood. The model is not named."
+		},
+		"softpoo-light-2026": {
+			"kind": "firsthand",
+			"date": "2026-12-13",
+			"url": "https://x.com/softpoo/status/2132014677224030323",
+			"by": "softpoo, on X, who paints 3D characters with GPT-6.3 Astra",
+			"says": "The hardest lesson was not to paint the light into the texture: it looks beautiful from one angle and the illusion breaks when the character turns. They ended up working out the highlights while the game runs."
 		}
 	},
 	"patterns": [
@@ -256,7 +401,7 @@
 			"title": "The names every model reaches for first",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "Characters called Elara, Mara, Elias, Voss, Vance, Vesper, Kestrel, Pip, Wren or Lys.",
 			"why": "A name asked for with no place, period or family behind it returns the most likely token. The favourites change with each model release, so this list ages faster than any other.",
 			"look": "Read the cast out loud. Ask where each name comes from: a real place and time, a joke, a person, a rule of the world. \"It sounded nice\" is a default.",
@@ -270,7 +415,8 @@
 				"ghost-couple-2026",
 				"kudonovel-2026",
 				"atum-thread-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"pip-count-2026"
 			],
 			"detect": {
 				"match": "whole",
@@ -371,8 +517,8 @@
 			"title": "Places made of two poetic words",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Lanternrest, Emberdeep, Vesperfall, Breakwater, Gloamwood: a mood word glued to a landscape word.",
+			"confirmed": "2027-01-01",
+			"tell": "Lanternrest, Lanternfall, Emberdeep, Vesperfall, Breakwater, Gloamwood: a mood word glued to a landscape word.",
 			"why": "It is the cheapest way to sound like a fantasy map. Real places are named after people, trades, mistakes and what is there.",
 			"look": "List every place. Cover half of each name: if the halves can be shuffled between places, no place has been named.",
 			"fine_when": "The compound is literal in the world (a mill on the ash road is Ashmill) and only one or two places do it.",
@@ -380,7 +526,9 @@
 			"sources": [
 				"atum-thread-2026",
 				"kattelu-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"willison-vibe-games-2026",
+				"drewface-lanterns-2026"
 			],
 			"detect": {
 				"in": [
@@ -389,20 +537,23 @@
 				],
 				"case": true,
 				"regex": [
-					"\\b(?:Ember|Lantern|Vesper|Gloam|Ash|Hollow|Raven|Moon|Star|Storm|Frost|Thorn|Dusk|Dawn|Mist|Shadow|Iron|Silver|Tide|Wind|Whisper)(?:fall|deep|rest|hold|wood|mere|haven|reach|watch|vale|gate|ford|bound|hollow|spire|moor|keep|light|veil|grove|crest|shore)\\b"
+					"\\b(?:Ember|Lantern|Vesper|Gloam|Ash|Hollow|Raven|Moon|Star|Storm|Frost|Thorn|Dusk|Dawn|Mist|Shadow|Iron|Silver|Tide|Wind|Whisper)(?:fall|deep|rest|hold|wood|mere|haven|reach|watch|vale|gate|ford|bound|hollow|spire|moor|keep|light|veil|grove|crest|shore|wick|wake)\\b"
 				]
 			},
 			"examples": {
 				"hits": [
 					"Return to Lanternrest",
 					"EMBER DEEP and Emberdeep",
-					"The road to Ashvale"
+					"The road to Ashvale",
+					"Welcome to Duskwick",
+					"Lanternwake Lighthouse"
 				],
 				"misses": [
 					"The moonlight is faint",
 					"A starfish",
 					"Windows",
-					"Ironing board"
+					"Ironing board",
+					"A candle with no wick"
 				]
 			}
 		},
@@ -450,15 +601,17 @@
 			"title": "The title somebody else also got",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Fall Line, Frostline, Low Sun, Dead Signal, Dusk Patrol, The Last Lantern: other people asked for the same game and got the same title.",
+			"confirmed": "2027-01-01",
+			"tell": "Fall Line, Frostline, Low Sun, Dead Signal, Dusk Patrol, Lanternfall, The Last Lantern: other people asked for the same game and got the same title.",
 			"why": "The model answers the brief with the same words every time. Players search a title and find three games.",
 			"look": "Search the exact title, and the title with one word less, on Steam, itch.io and the web. Do this on every run: it is the check that changes most from week to week.",
 			"fine_when": "You had it first and can show it.",
 			"fix": "Take the title from something only this game has: a character, a rule, a line a player repeats.",
 			"sources": [
 				"kattelu-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"senko-dusk-patrol-2026",
+				"drewface-lanterns-2026"
 			],
 			"detect": {
 				"match": "start",
@@ -477,13 +630,15 @@
 					"Dusk Patrol",
 					"Echoes of",
 					"Last Light",
-					"Hollow"
+					"Hollow",
+					"Bellwether"
 				]
 			},
 			"examples": {
 				"hits": [
 					"Emberdeep: The Lantern Keeper",
-					"Frostline Wildrun"
+					"Frostline Wildrun",
+					"Bellwether Station"
 				],
 				"misses": [
 					"Remember Me",
@@ -497,7 +652,7 @@
 			"title": "Lanterns",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "A lantern on the title screen, in the hand of the hero, on every door and in the name of the town.",
 			"why": "It is a cheap symbol of hope with a built-in light source, so it wins whenever nobody asked for something else.",
 			"look": "Count them by place: title, hero, village, rooms, enemies, items, names. One lantern with a job is design. Forty are wallpaper.",
@@ -511,7 +666,8 @@
 				"atum-thread-2026",
 				"kattelu-2026",
 				"lethemoor-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"drewface-lanterns-2026"
 			],
 			"detect": {
 				"match": "start",
@@ -585,7 +741,7 @@
 			"title": "Bells",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "Bells in rooms, on enemies, as upgrades, as an event, as the name of a boss.",
 			"why": "Like the lantern, a bell is a symbol that comes with a sound. Developers name it first when asked what gives an AI game away.",
 			"look": "Count bells in text, props, cards and events apart from the sounds, which have their own entry.",
@@ -593,7 +749,8 @@
 			"fix": "Keep the function (a warning, a lure, a timer) and find what this place would use for it.",
 			"sources": [
 				"atum-thread-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"theo-bellwether-2026"
 			],
 			"detect": {
 				"match": "start",
@@ -640,7 +797,7 @@
 			"title": "Harbours, tides and whales",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "The world drifts to the sea: a harbour town, a tide that comes for you, a whale, fog on the water.",
 			"why": "It arrives with the lighthouse. It gives mood for free and asks nothing of the level design.",
 			"look": "Would the game change if the sea were removed? If not, it is a backdrop nobody picked.",
@@ -649,7 +806,8 @@
 			"sources": [
 				"atum-thread-2026",
 				"kattelu-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"theo-bellwether-2026"
 			],
 			"detect": {
 				"match": "start",
@@ -688,7 +846,7 @@
 			"title": "Embers, ash and a dying glow",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "Ember in the title, the currency, the upgrade and the particles that float over the menu.",
 			"why": "Warm specks on a dark screen look finished at no cost, and the word sounds like fantasy.",
 			"look": "Count the word, then count the particle systems that float upwards with no fire under them.",
@@ -696,7 +854,9 @@
 			"fix": "Name the currency after what it is. Turn the particles off and see who misses them.",
 			"sources": [
 				"kattelu-2026",
-				"atum-thread-2026"
+				"atum-thread-2026",
+				"willison-vibe-games-2026",
+				"drewface-lanterns-2026"
 			],
 			"detect": {
 				"match": "start",
@@ -834,7 +994,7 @@
 			"title": "The game everybody asked for that week",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "A cyberpunk racer, a zombie street in the rain, a city to ride around, a snowboard run, a small GTA.",
 			"why": "A short prompt plus a new model gives thousands of people the same game within days.",
 			"look": "Say what a player does here that they cannot do in the game it resembles. Search for the clones.",
@@ -843,8 +1003,50 @@
 			"sources": [
 				"kattelu-2026",
 				"insidehook-2026",
-				"vidaextra-codex-2025"
+				"senko-dusk-patrol-2026"
 			]
+		},
+		{
+			"first_seen": "2027-01-01",
+			"id": "bellwether-level",
+			"area": "setting",
+			"status": "active",
+			"title": "Bellwether, the creative level",
+			"tell": "Somebody asked for an original level and got a place under water with music and a bell, called Bellwether. The name also lands on stations, towns and monsters.",
+			"why": "It is where GPT-6.2 Astra goes when it is told to be creative and nothing else. The request to surprise has a most common answer too.",
+			"look": "Search the project for the word. Then look at the level everybody calls the special one: would it exist if water, music and bells were forbidden?",
+			"fine_when": "The game is about sound or about the sea, or a person chose the word for what it means: the sheep that leads the flock.",
+			"fix": "Start the level from the verb of the game and not from a mood. Say what the player does here that they do nowhere else, and let the place follow.",
+			"models": [
+				"GPT-6.2 Astra",
+				"Claude Opus 5.5"
+			],
+			"sources": [
+				"theo-bellwether-2026",
+				"mollick-bellwether-2026"
+			],
+			"detect": {
+				"match": "start",
+				"in": [
+					"text",
+					"names",
+					"files"
+				],
+				"words": [
+					"bellwether"
+				]
+			},
+			"examples": {
+				"hits": [
+					"Welcome to Bellwether Station",
+					"bellwether_level.tscn"
+				],
+				"misses": [
+					"The bell rings in bad weather",
+					"Bell tower"
+				]
+			},
+			"confirmed": "2027-01-01"
 		},
 		{
 			"id": "over-explaining",
@@ -1060,14 +1262,14 @@
 			"title": "Everything is pivotal",
 			"status": "watch",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Lore that insists on how much something matters: a testament to, a pivotal moment, a reminder that, reflecting the.",
+			"confirmed": "2027-01-01",
+			"tell": "Lore that insists on how much something matters: it reflects the growing influence of, it forms part of the wider history of, a pivotal moment, a testament to.",
 			"why": "Emphasis is easier than an event.",
 			"look": "Search lore and store text for sentences that end by explaining their own meaning.",
 			"fine_when": "A pompous character says it and somebody laughs.",
 			"fix": "Say what happened, to whom, and stop.",
 			"sources": [
-				"techcrunch-wikipedia-2025"
+				"wikipedia-signs-2026"
 			],
 			"detect": {
 				"in": [
@@ -1079,17 +1281,21 @@
 					"\\bpivotal moment\\b",
 					"\\b(?:reflecting|underscoring|emphasi[sz]ing|highlighting) (?:the|its|their)\\b",
 					"\\ba (?:stark|constant|grim) reminder\\b",
-					"\\brich tapestry\\b"
+					"\\breflect(?:s|ed) the (?:growing|wider|broader|importance|influence)\\b",
+					"\\bpart of the (?:wider|broader) history\\b"
 				]
 			},
 			"examples": {
 				"hits": [
 					"A testament to their courage",
-					"emphasizing the bond"
+					"emphasizing the bond",
+					"The bell reflects the importance of the valley",
+					"It forms part of the wider history of the realm"
 				],
 				"misses": [
 					"Read the testament",
-					"a pivot joint"
+					"a pivot joint",
+					"The mirror reflects the light"
 				]
 			}
 		},
@@ -1139,7 +1345,6 @@
 			"fix": "Choose one material from the world (paper, wood, a machine) and a shape rule a screenshot can break, such as \"no circles\".",
 			"sources": [
 				"atum-thread-2026",
-				"itch-comments-2025",
 				"gameskit-2026",
 				"itch-ai-games-thread-2026"
 			],
@@ -1194,8 +1399,8 @@
 			"title": "Title, subtitle, header and footer on every element",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Each panel has a small label above, a title, a line under it and a footer with the buttons again.",
+			"confirmed": "2027-01-01",
+			"tell": "Each panel has a small label above, a title, a line under it and a footer with the buttons again. The label is often in tiny spaced capitals or monospace, sometimes numbered 01, 02, 03.",
 			"why": "It is the skeleton of a landing page.",
 			"look": "Count the text blocks on each screen that are not a choice, a number or a name.",
 			"fine_when": "Each line changes what the player does.",
@@ -1203,7 +1408,9 @@
 			"sources": [
 				"atum-thread-2026",
 				"paralect-2026",
-				"author-game-2026"
+				"author-game-2026",
+				"yage-smells-2026",
+				"jaymez-tells-2026"
 			]
 		},
 		{
@@ -1389,16 +1596,17 @@
 			"id": "meaningless-badges",
 			"area": "ui",
 			"title": "Badges and dots that mean nothing",
-			"status": "watch",
+			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "NEW, LIVE, a green dot, a tag of each colour with no key.",
+			"confirmed": "2027-01-01",
+			"tell": "NEW, LIVE, VERIFIED, a green dot that pulses beside something that never changes, a tag of each colour with no key.",
 			"why": "They fill the space around a title.",
 			"look": "Ask what the player does differently because of each badge.",
 			"fine_when": "It marks something the player has not seen and goes away.",
 			"fix": "Remove it, or give each colour one meaning in the whole game.",
 			"sources": [
-				"paralect-2026"
+				"paralect-2026",
+				"yage-smells-2026"
 			]
 		},
 		{
@@ -1435,6 +1643,27 @@
 			"sources": [
 				"kattelu-2026"
 			]
+		},
+		{
+			"first_seen": "2027-01-01",
+			"id": "cream-and-serif",
+			"area": "ui",
+			"status": "watch",
+			"title": "Cream, a serif and a touch of terracotta",
+			"tell": "Menus on warm off-white, large serif titles with one word in italics, and a single clay or orange accent.",
+			"why": "It is what comes out when somebody forbids the purple gradient: the second most common answer. The sources describe web pages, and nobody we have read has counted it in games yet.",
+			"look": "Ask what the cream is made of. If it is paper, somebody in the world wrote on it. If it is only a background colour, compare it with the last three web pages a model made for you.",
+			"fine_when": "The menu is a real thing in the world, such as a letter, a map or a ledger, and it looks used. Fantasy games had parchment long before.",
+			"fix": "Choose the material first and take the colour and the letter from it. Do not ask for the opposite of this either: near-black with one acid accent is the next default.",
+			"sources": [
+				"nielsen-aesthetic-2026",
+				"yage-smells-2026",
+				"capital-tells-2026"
+			],
+			"models": [
+				"Claude"
+			],
+			"confirmed": "2027-01-01"
 		},
 		{
 			"id": "mixels",
@@ -1505,10 +1734,8 @@
 			"fine_when": "The clash is the joke or the subject.",
 			"fix": "Pick the piece that is most yours and bring the others to it. Redraw the one the player sees most first.",
 			"sources": [
-				"pcgamer-doomscroll-2025",
 				"vibegamer-2026",
-				"steam-reviews-2026",
-				"vidaextra-codex-2025"
+				"steam-reviews-2026"
 			]
 		},
 		{
@@ -1594,36 +1821,115 @@
 			"title": "Light painted into the texture",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "A model with shadows and shine that do not move when the light does, and seams from a flat picture.",
-			"why": "The texture was projected from a generated image.",
-			"look": "Turn one light around the model. Open the UV map: a jumble of islands is the sign.",
+			"confirmed": "2027-01-01",
+			"tell": "A model with shadows and shine that do not move when the light does. Beautiful from one angle, wrong as soon as it turns.",
+			"why": "The texture was made to match one picture, and the picture already had its light.",
+			"look": "Turn one light around the model, then turn the model. What stays still is paint.",
 			"fine_when": "It is photogrammetry or a style with painted light, all of it.",
 			"fix": "Paint a flat colour texture again, or replace the model.",
 			"sources": [
-				"edwards-3d-2024",
-				"atum-thread-2026"
+				"atum-thread-2026",
+				"softpoo-light-2026"
 			]
 		},
 		{
 			"id": "dense-blob",
 			"area": "art3d",
-			"title": "Fifty thousand triangles for a crate",
+			"title": "A quarter of a million triangles for one hero",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Dense meshes with no loops, limbs welded together, sides that do not match.",
-			"why": "The mesh was inflated from a picture, not built to move.",
+			"confirmed": "2027-01-01",
+			"tell": "A wireframe so thick that it looks solid, in a game for the browser. No loops where the body bends, limbs welded together, sides that do not match.",
+			"why": "Code can divide a surface again for free, and smoother looks better in the picture. Nobody asked what the mesh would cost in the game.",
 			"look": "Turn on the wireframe. Count triangles per object against its size on screen. Try to bend an elbow.",
 			"fine_when": "It is a statue seen once, and it runs well.",
-			"fix": "Rebuild the simple ones: a crate takes minutes. Retopologise what moves.",
+			"fix": "Give each object a budget before it is built and ask for the count afterwards. A crate needs very few. Retopologise what moves.",
 			"sources": [
-				"edwards-3d-2024",
-				"atum-thread-2026"
+				"atum-thread-2026",
+				"vlad-triangles-2026",
+				"jozz-wire-2026"
 			],
 			"detect": {
 				"measure": "mesh_density"
 			}
+		},
+		{
+			"id": "pile-of-primitives",
+			"area": "art3d",
+			"title": "A ball, two cones and a cylinder",
+			"status": "active",
+			"first_seen": "2027-01-01",
+			"confirmed": "2027-01-01",
+			"tell": "A ball for the head, cones for the ears, a cylinder for the skirt, all smoothed and painted in flat colours. It looks like a mannequin.",
+			"why": "An LLM builds by code, and code starts from spheres, cones and cylinders. Sticking them together takes one line. Shaping one surface takes many passes that nobody asked for.",
+			"look": "Turn on the wireframe and count how many loose pieces make the body. Then go close: do they join, or do they only cross?",
+			"fine_when": "Simple solids are the style of the whole game and every object follows it.",
+			"fix": "Agree on the silhouette first, in grey and from four sides. Join the pieces into one surface before painting, or make the blocks the style of everything.",
+			"models": [
+				"GPT-6.3 Astra",
+				"Gemini 4 Neon"
+			],
+			"sources": [
+				"shin-primitives-2026",
+				"soren-primitives-2026",
+				"kiri-station-2026",
+				"powell-primitives-2026"
+			]
+		},
+		{
+			"id": "only-from-the-front",
+			"area": "art3d",
+			"title": "Perfect until it turns around",
+			"status": "watch",
+			"first_seen": "2027-01-01",
+			"confirmed": "2027-01-01",
+			"tell": "The front matches the drawing. The back is flat, blocky or missing.",
+			"why": "It was compared with one picture, so it was finished where the picture could see.",
+			"look": "Turn each character and each prop a full circle, slowly, at the distance of the game camera and closer.",
+			"fine_when": "The camera never goes there: a side-on game, a backdrop, a portrait.",
+			"fix": "Judge it from at least four sides each time, not at the end. Say which sides the player sees and finish those.",
+			"models": [
+				"GPT-6.2 Astra"
+			],
+			"sources": [
+				"david-turntable-2026"
+			]
+		},
+		{
+			"first_seen": "2027-01-01",
+			"id": "texture-on-everything",
+			"area": "art3d",
+			"status": "watch",
+			"title": "Every stone wants to be looked at",
+			"tell": "Walls, floor and grass with the same amount of grain, and colours a little washed out. The eye has nowhere to rest.",
+			"why": "Detail is the quickest way to look finished in one picture, so each surface gets it without asking what the player needs to see.",
+			"look": "Make a screenshot small and grey. If the player, the enemy and the way out do not stand out from the wall, the wall is talking too much.",
+			"fine_when": "The look is realistic and light, depth or movement separate what matters.",
+			"fix": "Choose the three things that must be seen in each view and take detail away from the rest.",
+			"models": [
+				"Claude Opus 5.6"
+			],
+			"sources": [
+				"angaisb-texture-2026"
+			],
+			"confirmed": "2027-01-01"
+		},
+		{
+			"first_seen": "2027-01-01",
+			"id": "floating-and-backwards",
+			"area": "art3d",
+			"status": "active",
+			"title": "It floats, or it faces the wrong way",
+			"tell": "A creature a hand above the ground, feet inside the board, a head turned backwards, a trigger on the wrong side.",
+			"why": "The agent checks a number and not the picture. It measures to an invisible box, sees zero and says that it is fixed.",
+			"look": "Put the camera at ground level and look from the side, at rest and moving. Then turn each object in the hand: which way is the front?",
+			"fine_when": "It flies, it is a ghost, or the joke is on purpose.",
+			"fix": "Give the height to one system only and decide one forward for the whole game. Ask for a picture from the side as proof, never for the word fixed.",
+			"sources": [
+				"qorpo-wrong-2026",
+				"angaisb-trigger-2026"
+			],
+			"confirmed": "2027-01-01"
 		},
 		{
 			"id": "bell-sounds",
@@ -1693,19 +1999,18 @@
 			"first_seen": "2026-12-30",
 			"id": "voice-reads-the-script",
 			"area": "audio",
-			"status": "watch",
+			"status": "retired",
 			"title": "A voice that reads instead of talking",
 			"tell": "Flat intonation, the stress on the wrong word and the same delivery whatever is happening, above all in shopkeepers and quest-givers who repeat their lines.",
-			"why": "Text-to-speech gets the line without the scene: nobody told it who is listening, what just happened or which word matters.",
+			"why": "Retired because it is about text-to-speech and this catalogue follows LLMs. Neither of its sources says what a generated voice sounds like, and one shows a person taken for a machine.",
 			"look": "Somebody has to listen. Play ten lines of one character in a row, then the same line after a victory and after a defeat.",
 			"fine_when": "The speaker is a machine or a loudspeaker. A person in a first acting job can sound the same, so ask who recorded it before saying anything.",
 			"fix": "Decide which lines need a voice at all. Record those with a person who knows the scene, and leave the rest as text or as a short sound. If a generated voice stays, the store page says so.",
 			"sources": [
-				"allthings-tts-2025",
 				"pcgamesn-voices-2026",
 				"dexerto-human-voice-2026"
 			],
-			"confirmed": "2026-12-30"
+			"confirmed": "2027-01-01"
 		},
 		{
 			"id": "features-never-met",
@@ -1713,17 +2018,17 @@
 			"title": "Features that never met each other",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "Crafting, a skill tree, a pet, weather and prophecies, and none changes how you play the others.",
+			"confirmed": "2027-01-01",
+			"tell": "Crafting, a skill tree, a pet, weather and prophecies, and none changes how you play the others. Or three ideas nobody asked for while the basic verb is missing.",
 			"why": "Each was a good idea in its own message. Adding is one prompt; removing takes a judgement.",
 			"look": "For each system write what decision it adds and which other system it touches. Two empty boxes and it is a candidate to go.",
 			"fine_when": "It is a toy box and says so.",
 			"fix": "Remove before you connect. Few things, excellent, beat many without sense.",
 			"sources": [
-				"seagames-2025",
 				"vibegamer-2026",
 				"author-game-2026",
-				"itch-ai-games-thread-2026"
+				"itch-ai-games-thread-2026",
+				"mollick-cutter-2026"
 			]
 		},
 		{
@@ -1739,8 +2044,7 @@
 			"fine_when": "It is a small reward between real choices.",
 			"fix": "Make an option change a verb: what the heavy attack does, not how much.",
 			"sources": [
-				"author-game-2026",
-				"wayline-blessings-2025"
+				"author-game-2026"
 			],
 			"detect": {
 				"in": [
@@ -1769,22 +2073,22 @@
 			"title": "Difficulty that jumps",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
-			"tell": "A room that kills you from nowhere, then ten that cannot. Damage while standing still.",
+			"confirmed": "2027-01-01",
+			"tell": "A room that kills you from nowhere, then ten that cannot. Damage while standing still. Or no way to lose from beginning to end.",
 			"why": "The numbers look reasonable in a table and nobody played them in a row.",
 			"look": "Play from the start, more than once, and note where you die. Read the data of real runs if the game keeps it.",
-			"fine_when": "The spike is a boss and the game warned you.",
+			"fine_when": "The spike is a boss and the game warned you, or it is a calm game where losing was never the point.",
 			"fix": "Change one number at a time with a run before and after. A broken build once in a while is a joy; one that cannot lose is a bug.",
 			"sources": [
-				"seagames-2025",
-				"atum-thread-2026"
+				"atum-thread-2026",
+				"buddingmonkey-failure-2026"
 			]
 		},
 		{
 			"id": "obstacles-that-cannot-matter",
 			"area": "design",
 			"title": "Decoration that pretends to be a mechanic",
-			"status": "active",
+			"status": "watch",
 			"first_seen": "2026-12-30",
 			"confirmed": "2026-12-30",
 			"tell": "Webs and blocks where nobody walks, levers with no effect, a notice board in a place you want to leave.",
@@ -1793,8 +2097,6 @@
 			"fine_when": "It is scenery and looks like scenery.",
 			"fix": "Remove it, or make it matter in the first room where it appears.",
 			"sources": [
-				"pcgamer-doomscroll-2025",
-				"seagames-2025",
 				"author-game-2026"
 			]
 		},
@@ -1804,7 +2106,7 @@
 			"title": "Controls nobody tuned",
 			"status": "active",
 			"first_seen": "2026-12-30",
-			"confirmed": "2026-12-30",
+			"confirmed": "2027-01-01",
 			"tell": "Mouse sensitivity that is wrong on the first second, a floaty jump, hits with no weight, constant speeds.",
 			"why": "It cannot be seen in a screenshot or in a test, so an agent does not notice.",
 			"look": "Hand it to somebody and say nothing. Check sensitivity, acceleration, jump arc, input buffer, hit pause, camera, vibration.",
@@ -1812,7 +2114,8 @@
 			"fix": "Tune the most repeated action first, with a person holding the controller.",
 			"sources": [
 				"atum-thread-2026",
-				"vibejam-2026"
+				"vibejam-2026",
+				"antgames-lessons-2026"
 			],
 			"detect": {
 				"measure": "linear_motion"
@@ -1852,6 +2155,46 @@
 			]
 		},
 		{
+			"first_seen": "2027-01-01",
+			"id": "scene-without-a-game",
+			"area": "design",
+			"status": "active",
+			"title": "A beautiful place with nothing to do",
+			"tell": "Somebody walks around a splendid scene with weather, reflections and physics. There is no goal, no risk and no reason to come back.",
+			"why": "The request described how it should look, and a good screenshot was the only test it had to pass.",
+			"look": "Replace the art with grey boxes and turn the effects off. Is there something to play for two minutes? Say what the player can lose.",
+			"fine_when": "It is a walk, a toy or a test of technology, and it says so.",
+			"fix": "Write the loop in one line: what you do, what changes and why you do it again. Make it work with boxes before the next effect.",
+			"models": [
+				"GPT-6.3 Astra",
+				"Claude Opus 5.6"
+			],
+			"sources": [
+				"luca-scenes-2026",
+				"eigen-demos-2026"
+			],
+			"confirmed": "2027-01-01"
+		},
+		{
+			"first_seen": "2027-01-01",
+			"id": "quest-the-story-breaks",
+			"area": "design",
+			"status": "watch",
+			"title": "The quest that the story breaks",
+			"tell": "You go to hand in a quest and the character is gone: another part of the story moved them.",
+			"why": "Each quest was asked for and tested alone, from the right place and in the right order.",
+			"look": "Play the quests in the wrong order. For each character that the plot moves, list who was still looking for them.",
+			"fine_when": "The loss is the point and the game tells you so.",
+			"fix": "Decide what happens to every open quest when the plot moves somebody: it waits, it changes or it fails out loud.",
+			"models": [
+				"Claude Opus 5.5"
+			],
+			"sources": [
+				"willison-vibe-games-2026"
+			],
+			"confirmed": "2027-01-01"
+		},
+		{
 			"id": "capsule-sheen",
 			"area": "store",
 			"title": "The cover with the generated look",
@@ -1888,7 +2231,7 @@
 			"id": "brochure-copy",
 			"area": "store",
 			"title": "A store page that lists nouns",
-			"status": "active",
+			"status": "watch",
 			"first_seen": "2026-12-30",
 			"confirmed": "2026-12-30",
 			"tell": "\"Embark on an epic journey through a richly crafted world\", then a list of features with an icon each.",
@@ -1898,7 +2241,7 @@
 			"fix": "Say what you do, with a verb, in the first line. One thing that only happens here, in the second.",
 			"sources": [
 				"paralect-2026",
-				"techcrunch-wikipedia-2025"
+				"wikipedia-signs-2026"
 			],
 			"detect": {
 				"in": [

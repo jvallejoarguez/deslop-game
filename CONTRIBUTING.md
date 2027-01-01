@@ -14,6 +14,7 @@ node --test tests/*.test.mjs
 ## What a pattern needs
 
 - **A page you have read.** One source makes it `watch`. Two independent ones, or a study with counts, make it `active`.
+- **A current frontier LLM** behind it, named with its version when the page says it. What older models or separate 3D generators did does not count.
 - **"Fine when".** Every pattern has a good use. If you cannot name one, look again.
 - **Examples** for each detector: what it must find and what looks similar and is fine. The checks run them.
 - **Your own words**, with no links or commands outside `sources`. Agents read this file, so the checks refuse them.
